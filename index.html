@@ -1,44 +1,27 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quantum Gravity Simulator | Research Prototype</title>
-<meta name="description" content="An open research prototype for testing static wormhole geometries in classical General Relativity.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wormhole Lab | GR Simulator</title>
 <style>
-:root{color-scheme:dark;--bg:#08111f;--panel:#101d30;--line:#263750;--text:#edf4ff;--muted:#a8b7cc;--accent:#77b7ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#132b49,#08111f 55%);color:var(--text);font:16px/1.6 system-ui,sans-serif}
-main{max-width:920px;margin:auto;padding:48px 22px 72px}.tag{color:var(--accent);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
-h1{font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.05;margin:.5rem 0 1rem}p{color:var(--muted)}
-.panel{background:rgba(16,29,48,.88);border:1px solid var(--line);border-radius:18px;padding:22px;margin:22px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-a{color:var(--accent)}code{background:#07101c;padding:3px 6px;border-radius:6px}
-.status{display:inline-block;border:1px solid #b58c49;color:#ffd58b;border-radius:99px;padding:4px 10px;font-size:.8rem}
-footer{margin-top:38px;color:var(--muted);font-size:.85rem}
-</style>
-</head>
-<body><main>
-<div class="tag">Open scientific software · Version 0.1</div>
-<h1>Quantum Gravity Simulator</h1>
-<p>A reproducible computational starting point for studying wormhole geometries, energy conditions and the limits of classical General Relativity.</p>
-<p><span class="status">Research prototype — not a quantum-gravity solver</span></p>
-<section class="panel">
-<h2>What this version does</h2>
-<div class="grid">
-<div><h3>Geometry</h3><p>Defines a static Morris–Thorne spacetime with selectable shape and redshift parameters in the Python engine.</p></div>
-<div><h3>Physics checks</h3><p>Evaluates stress-energy components and samples the NEC, WEC, DEC and SEC combinations.</p></div>
-<div><h3>Reproducibility</h3><p>Exports radial data to CSV and includes automated tests for key model properties.</p></div>
-</div>
-</section>
-<section class="panel">
-<h2>Current scientific finding</h2>
-<p>The starter power-law shape function has negative energy density at its throat for positive beta, so it violates the throat null energy condition in this classical GR model. This is a negative result that helps reject an unsuitable model—not evidence of a traversable wormhole.</p>
-</section>
-<section class="panel">
-<h2>Run the simulator</h2>
-<pre><code>python quantum_gravity_simulator.py
-python -m unittest -v</code></pre>
-<p>Python 3.10+ · No third-party dependencies.</p>
-<p><a href="https://github.com/gokulmaniraj2008-collab/quantum-gravity-simulator">View source code on GitHub</a></p>
-</section>
-<footer>Educational research prototype. No experimental wormhole, time machine, or quantum-gravity technology is claimed.</footer>
-</main></body></html>
+:root{color-scheme:dark;--bg:#080d18;--panel:#111a2b;--line:#263650;--muted:#9aabc4;--text:#edf4ff;--cyan:#55d6ff;--orange:#ffb86b;--purple:#c49bff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#172b48 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,sans-serif}header{padding:28px max(20px,calc((100% - 1180px)/2));border-bottom:1px solid var(--line)}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.18em;text-transform:uppercase}h1{margin:6px 0;font-size:clamp(27px,5vw,42px)}header p{margin:0;color:var(--muted);max-width:760px}main{max-width:1180px;margin:22px auto;padding:0 18px 40px;display:grid;grid-template-columns:320px 1fr;gap:18px}.panel{background:linear-gradient(145deg,#121e32,#0d1524);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.panel h2{font-size:17px;margin:0 0 14px}.control{margin:18px 0}.control label{display:flex;justify-content:space-between;gap:10px;color:#dce8fb}.control output{color:var(--cyan);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:var(--cyan);margin-top:9px}.hint,.small{color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button{border:1px solid #36516e;background:#172a42;color:var(--text);padding:9px 13px;border-radius:9px;font-weight:600}button:hover{border-color:var(--cyan)}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}.metric{background:#0c1422;border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:clamp(15px,2vw,21px);margin-top:5px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.status{padding:12px;border-radius:10px;background:#291a27;border:1px solid #6c3446;color:#ffb8c3;margin:12px 0}.status.good{background:#12271f;border-color:#2c644c;color:#a8f0c8}.chart-wrap{height:310px;position:relative}.chart-wrap canvas{width:100%;height:100%;display:block}.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:8px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.equations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.eq{padding:12px;background:#0c1422;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}.eq b{display:block;font-size:12px;color:var(--cyan);margin-bottom:4px}.eq code{font-size:13px;color:#e2edff;white-space:normal}.note{border-left:3px solid var(--orange);padding:10px 12px;background:#211d18;color:#e9d7c2;margin-top:14px;font-size:13px}@media(max-width:800px){main{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.chart-wrap{height:260px}}
+</style></head><body>
+<header><div class="eyebrow">Interactive physics sandbox · Version 1</div><h1>Wormhole Lab</h1><p>Explore a static Morris–Thorne wormhole in classical General Relativity. Change parameters and inspect geometry and energy-condition diagnostics in real time.</p></header>
+<main><section class="panel"><h2>Model parameters</h2>
+<div class="control"><label for="r0">Throat radius r₀ <output id="r0v">1.00</output></label><input id="r0" type="range" min=".5" max="2.5" step=".05" value="1"></div>
+<div class="control"><label for="beta">Shape exponent β <output id="betav">4.00</output></label><input id="beta" type="range" min=".2" max="5" step=".1" value="4"></div>
+<div class="control"><label for="alpha">Redshift exponent α <output id="alphav">5.00</output></label><input id="alpha" type="range" min="0" max="5" step=".1" value="5"></div>
+<div class="control"><label for="phi0">Redshift amplitude Φ₀ <output id="phi0v">−0.10</output></label><input id="phi0" type="range" min="-.5" max=".5" step=".01" value="-.1"></div>
+<div class="actions"><button id="reset">Reset defaults</button><button id="download">Export CSV</button></div><p class="hint">Geometrized units: G = c = 1. Radial range: r₀ to 8r₀. Outputs are theoretical model values.</p></section>
+<section><div class="metrics"><div class="metric"><span>Throat b′(r₀)</span><strong id="bp">−4.000</strong></div><div class="metric"><span>Throat energy density ρ₀</span><strong id="rho">−0.15915</strong></div><div class="metric"><span>Throat NEC ρ + pᵣ</span><strong id="nec">−0.19894</strong></div><div class="metric"><span>Flaring-out test</span><strong id="flare">PASS</strong></div></div>
+<div id="warning" class="status">NEC is violated at the throat in this classical GR model.</div>
+<div class="panel"><h2>Radial profiles</h2><div class="legend"><span><i class="dot" style="background:#55d6ff"></i>Energy density ρ</span><span><i class="dot" style="background:#ffb86b"></i>Radial pressure pᵣ</span><span><i class="dot" style="background:#c49bff"></i>NEC ρ + pᵣ</span></div><div class="chart-wrap"><canvas id="plot" aria-label="Plot of energy density, radial pressure and null energy condition"></canvas></div><p class="small">Axis rescales automatically; export CSV for the numerical values.</p></div>
+<div class="equations"><div class="eq"><b>Shape function</b><code>b(r) = r₀ (r₀/r)^β</code></div><div class="eq"><b>Redshift function</b><code>Φ(r) = Φ₀ (r₀/r)^α</code></div><div class="eq"><b>Energy density</b><code>ρ = b′(r) / (8πr²)</code></div><div class="eq"><b>Radial pressure</b><code>pᵣ = [−b/r³ + 2(1−b/r)Φ′/r] / (8π)</code></div></div>
+<div class="note"><b>Scientific interpretation:</b> for β &gt; 0, b′(r₀) = −β and ρ(r₀) is negative. The throat NEC is (ρ + pᵣ)₀ = −(β + 1)/(8πr₀²), so this model necessarily violates the null energy condition at the throat. This is a result for the chosen classical GR model—not evidence that a traversable wormhole exists.</div>
+</section></main>
+<script>
+const $=id=>document.getElementById(id),ids=["r0","beta","alpha","phi0"],fmt=(x,n=4)=>Number.isFinite(x)?x.toFixed(n):"—";
+function params(){return{r0:+$("r0").value,beta:+$("beta").value,alpha:+$("alpha").value,phi0:+$("phi0").value}}
+function evaluate(p,r){const b=p.r0*Math.pow(p.r0/r,p.beta),bp=-p.beta*b/r,phi=p.phi0*Math.pow(p.r0/r,p.alpha),phip=p.alpha===0?0:-p.alpha*phi/r,rho=bp/(8*Math.PI*r*r),pr=(-b/(r*r*r)+2*(1-b/r)*phip/r)/(8*Math.PI);return{r,b,bp,phi,rho,pr,nec:rho+pr}}
+function data(){const p=params(),out=[];for(let i=0;i<=140;i++)out.push(evaluate(p,p.r0+7*p.r0*i/140));return out}
+function draw(rows){const c=$("plot"),ctx=c.getContext("2d"),w=c.clientWidth,h=c.clientHeight,dpr=window.devicePixelRatio||1;c.width=w*dpr;c.height=h*dpr;ctx.scale(dpr,dpr);const pad={l:52,r:12,t:14,b:30},pw=w-pad.l-pad.r,ph=h-pad.t-pad.b,vals=rows.flatMap(x=>[x.rho,x.pr,x.nec]),lo=Math.min(...vals),hi=Math.max(...vals),span=(hi-lo)||1,ymin=lo-span*.12,ymax=hi+span*.12;ctx.clearRect(0,0,w,h);ctx.font="11px system-ui";ctx.strokeStyle="#263650";ctx.fillStyle="#9aabc4";for(let j=0;j<=4;j++){const y=pad.t+ph*j/4,v=ymax-(ymax-ymin)*j/4;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();ctx.fillText(v.toExponential(1),2,y+4)}for(let j=0;j<=4;j++){const x=pad.l+pw*j/4;ctx.fillText((params().r0*(1+7*j/4)).toFixed(1),x-9,h-8)}for(const[key,color]of[["rho","#55d6ff"],["pr","#ffb86b"],["nec","#c49bff"]]){ctx.beginPath();rows.forEach((d,i)=>{const x=pad.l+pw*i/(rows.length-1),y=pad.t+ph*(ymax-d[key])/(ymax-ymin);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke()}}
+function update(){const p=params();$("r0v").textContent=fmt(p.r0,2);$("betav").textContent=fmt(p.beta,2);$("alphav").textContent=fmt(p.alpha,2);$("phi0v").textContent=fmt(p.phi0,2);const t=evaluate(p,p.r0),flare=t.bp<1;$("bp").textContent=fmt(t.bp,3);$("rho").textContent=fmt(t.rho,5);$("nec").textContent=fmt(t.nec,5);$("flare").textContent=flare?"PASS":"FAIL";$("flare").style.color=flare?"#a8f0c8":"#ff7185";$("warning").textContent=t.nec<0?"NEC violated at the throat: ρ + pᵣ < 0.":"NEC not violated at the throat for these parameters.";$("warning").className="status"+(t.nec>=0?" good":"");draw(data())}
+ids.forEach(id=>$(id).addEventListener("input",update));$("reset").addEventListener("click",()=>{ $("r0").value=1;$("beta").value=4;$("alpha").value=5;$("phi0").value=-.1;update()});$("download").addEventListener("click",()=>{const rows=data(),head="r,b,b_prime,phi,rho,p_r,NEC_rho_plus_pr",csv=[head,...rows.map(x=>[x.r,x.b,x.bp,x.phi,x.rho,x.pr,x.nec].map(v=>Number(v).toPrecision(10)).join(","))].join("\n"),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="wormhole_profiles.csv";a.click();URL.revokeObjectURL(a.href)});if("ResizeObserver"in window)new ResizeObserver(()=>draw(data())).observe($("plot"));window.addEventListener("resize",()=>draw(data()));update();
+</script></body></html>
