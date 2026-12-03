@@ -1,46 +1,25 @@
-# Quantum Gravity Simulator — GR Baseline Prototype
+# Quantum Gravity Simulator — interactive GR baseline
 
-A reproducible starter project for investigating static, spherically symmetric
-Morris–Thorne wormhole geometries in **classical General Relativity**, using
-geometrized units \(G=c=1\).
+This project contains a browser-based interactive explorer and a Python reference implementation for a static Morris–Thorne wormhole in **classical General Relativity**.
 
-## Current scope
+## Interactive website
+Open `index.html` in a modern browser or deploy this repository as a static Vercel site. It has live parameter sliders, radial plots, throat diagnostics, and CSV export. No build command or API key is required.
 
-- Power-law shape function: \(b(r)=r_0(r_0/r)^\beta\)
-- Power-law redshift function: \(\Phi(r)=\Phi_0(r_0/r)^\alpha\)
-- Stress-energy components in the orthonormal frame
-- Radial scan of NEC, WEC, DEC and SEC combinations
-- CSV export and unit tests
+## Model
+- Shape function: \(b(r)=r_0(r_0/r)^\beta\)
+- Redshift function: \(\Phi(r)=\Phi_0(r_0/r)^\alpha\)
+- Geometrized units: \(G=c=1\)
+- Energy density: \(\rho=b'(r)/(8\pi r^2)\)
+- Radial pressure: \(p_r=[-b/r^3+2(1-b/r)\Phi'/r]/(8\pi)\)
 
-## Run locally
+At the throat, \(b'(r_0)=-\beta\), \(\rho_0=-\beta/(8\pi r_0^2)\), and \((\rho+p_r)_0=-(\beta+1)/(8\pi r_0^2)\). For positive \(\beta\), the flaring-out condition is satisfied but the null energy condition is violated at the throat.
 
-Requires Python 3.10+; no third-party packages are required.
-
+## Python reference engine
+Requires Python 3.10+ and no third-party packages:
 ```bash
 python quantum_gravity_simulator.py
 python -m unittest -v
 ```
 
-## Important first result
-
-For this shape-function family, \(b'(r_0)=-\beta\). In this GR model,
-\(\rho(r_0)=b'(r_0)/(8\pi r_0^2)\), which is negative for \(\beta>0\).
-Therefore this selected family violates the throat NEC. This is a useful
-negative result, not a successful traversable-wormhole design.
-
-## Limitations
-
-This repository is not yet a quantum-gravity solver and does not implement
-modified \(f(R,T)\) gravity, quantum stress-energy, tidal-force constraints,
-time-dependent stability, or closed timelike curves. Numerical scans are not
-proofs over a continuous domain. Equations and limits must be independently
-verified before publication.
-
-## Project roadmap
-
-1. Verify the Einstein-equation expressions symbolically.
-2. Add alternative shape functions and analytic throat limits.
-3. Add tidal-force and traversal-time analysis.
-4. Derive a matter model and time-dependent stability equations.
-5. Add quantum-field stress-energy only with a clearly stated approximation.
-6. Compare numerical results with peer-reviewed literature.
+## Scientific scope
+This is a classical, static, spherically symmetric GR toy model—not a quantum-gravity solver. It does not establish that traversable wormholes exist, and it does not yet model stability, formation, quantum fields, tidal-force constraints, or closed timelike curves. Numerical scans are not proofs over a continuous domain; equations and limits should be independently checked before publication.
