@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantum Gravity Simulator | Research Prototype</title>
+<meta name="description" content="An open research prototype for testing static wormhole geometries in classical General Relativity.">
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#101d30;--line:#263750;--text:#edf4ff;--muted:#a8b7cc;--accent:#77b7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#132b49,#08111f 55%);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:48px 22px 72px}.tag{color:var(--accent);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.05;margin:.5rem 0 1rem}p{color:var(--muted)}
+.panel{background:rgba(16,29,48,.88);border:1px solid var(--line);border-radius:18px;padding:22px;margin:22px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+a{color:var(--accent)}code{background:#07101c;padding:3px 6px;border-radius:6px}
+.status{display:inline-block;border:1px solid #b58c49;color:#ffd58b;border-radius:99px;padding:4px 10px;font-size:.8rem}
+footer{margin-top:38px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body><main>
+<div class="tag">Open scientific software · Version 0.1</div>
+<h1>Quantum Gravity Simulator</h1>
+<p>A reproducible computational starting point for studying wormhole geometries, energy conditions and the limits of classical General Relativity.</p>
+<p><span class="status">Research prototype — not a quantum-gravity solver</span></p>
+<section class="panel">
+<h2>What this version does</h2>
+<div class="grid">
+<div><h3>Geometry</h3><p>Defines a static Morris–Thorne spacetime with selectable shape and redshift parameters in the Python engine.</p></div>
+<div><h3>Physics checks</h3><p>Evaluates stress-energy components and samples the NEC, WEC, DEC and SEC combinations.</p></div>
+<div><h3>Reproducibility</h3><p>Exports radial data to CSV and includes automated tests for key model properties.</p></div>
+</div>
+</section>
+<section class="panel">
+<h2>Current scientific finding</h2>
+<p>The starter power-law shape function has negative energy density at its throat for positive beta, so it violates the throat null energy condition in this classical GR model. This is a negative result that helps reject an unsuitable model—not evidence of a traversable wormhole.</p>
+</section>
+<section class="panel">
+<h2>Run the simulator</h2>
+<pre><code>python quantum_gravity_simulator.py
+python -m unittest -v</code></pre>
+<p>Python 3.10+ · No third-party dependencies.</p>
+<p><a href="https://github.com/gokulmaniraj2008-collab/quantum-gravity-simulator">View source code on GitHub</a></p>
+</section>
+<footer>Educational research prototype. No experimental wormhole, time machine, or quantum-gravity technology is claimed.</footer>
+</main></body></html>
