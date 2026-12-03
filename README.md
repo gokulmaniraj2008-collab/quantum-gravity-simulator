@@ -20,7 +20,7 @@ Requires Python 3.10+ and no third-party packages:
 python quantum_gravity_simulator.py
 python -m unittest discover -s tests -v
 ```
-The analytic tests independently check the throat identities, NEC sign, shape-function behavior outside the throat, and the constant-redshift limit. GitHub Actions runs them on pushes and pull requests to `main`.
+The analytic tests independently check the throat identities, NEC sign, shape-function behavior outside the throat, and the constant-redshift limit. Lensing regression tests independently integrate the equatorial null-geodesic equation and check reference deflection angles for the default model. GitHub Actions runs the suite on pushes and pull requests to `main`.
 
 ## Scientific reference
 The displayed density and radial-pressure equations have been cross-checked against the Morris–Thorne 1988 framework. That paper writes radial tension \(\tau\); this project uses radial pressure \(p_r=-\tau\). See [SCIENTIFIC_REFERENCES.md](SCIENTIFIC_REFERENCES.md) for the equation mapping, DOI, and limitations.
